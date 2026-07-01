@@ -1,0 +1,18 @@
+database:
+  host: localhost
+  port: 3306
+  user: root
+  password: your_password
+  name: stock
+  charset: utf8mb4
+
+api:
+  tushare_token: your_tushare_token
+
+collector:
+  fetch_days: 30
+  request_interval: 0.1
+
+analyzer:
+  training_days: 500
+  prediction_days: 120

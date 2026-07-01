@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "采集数据 (collect)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/collect.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    },
+    {
+      "name": "AI 分析 (analyze)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/analyzer.py",
+      "args": ["000001.SZ"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    }
+  ]
+}
